@@ -70,7 +70,6 @@ appsettings.json
 node_modules/
 .next/
 out/
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -80,10 +79,10 @@ yarn-error.log*
 pnpm-debug.log*
 
 # Optional
-.vscode/
 dist/
 
 # OS-specific
 .DS_Store
 Thumbs.db
 /HackSocial.MentalHealthApp.Api/appsettings.Development.json
+config.bat
